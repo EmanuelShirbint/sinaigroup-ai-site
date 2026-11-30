@@ -1096,15 +1096,15 @@ body:has(#main-case-studies:target) #case-studies{display:block!important}
 .dpage .cta .dh2{margin-inline:auto}
 .dpage .cta .hactions{justify-content:center}
 
-/* NVIDIA Inception member badge: official artwork file, unmodified. It sits at the top of every page, between the
+/* NVIDIA Inception member badge: official vector artwork file (SVG), unmodified. It sits at the top of every page, between the
    rule under the header and the small section label, tilted 12deg rising to the right (owner's instruction,
    30 Nov 2026). --nvh is the height of the badge's visible frame (80px on phones, up to 120px on wide screens);
    --nve is the extra room the tilted corners need above and below. Percent sizes/margins on the image cancel
    the clear space built into the file, so this element's box is exactly the visible frame. The top margins keep
    the tilted badge 16px under the header rule in each header layout (72px bar, 110px two-row bar, in-flow bar). */
-.phead .nv-top{--nvh:clamp(80px,8.1vw,120px);--nve:calc(var(--nvh)*.27);display:flow-root;width:calc(var(--nvh)*2.71687);line-height:0;
+.phead .nv-top{--nvh:clamp(80px,8.1vw,120px);--nve:calc(var(--nvh)*.27);display:flow-root;width:calc(var(--nvh)*2.72034);line-height:0;
   margin:calc(var(--nve) - 62px) 0 calc(14px + var(--nve));transform:rotate(-12deg)}
-.phead .nv-top img{display:block;width:111.086%;max-width:none;height:auto;margin:-5.765% -5.543% -5.543%}
+.phead .nv-top img{display:block;width:111.355%;max-width:none;height:auto;margin:-5.652% -5.674% -5.652%}
 @media(min-width:901px) and (max-width:1215px){.phead .nv-top{margin-top:calc(var(--nve) - 24px)}}
 @media(max-width:900px){.view .phead .nv-top{margin-top:max(calc(var(--nve) - 134px),calc(-14px - var(--nvh) - var(--nve)))}}
 @media(max-width:700px){.view:not(#home) .phead .nv-top{margin:calc(16px + var(--nve) - var(--mobile-hero-top-gap)) 0 calc(16px + var(--nve))}
